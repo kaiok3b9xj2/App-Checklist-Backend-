@@ -32,8 +32,17 @@ router.group(() => {
   router.get('/:id', '#controllers/users_controller.show')
 }).prefix('/users')
 
+// Rotas de Checklists
 router.group(() => {
   router.get('/', '#controllers/checklists_controller.index')
   router.get('/search', '#controllers/checklists_controller.search')
   router.get('/:id', '#controllers/checklists_controller.show')
 }).prefix('/checklists')
+
+// Rotas de Serviços
+router.group(() => {
+  router.get('/', '#controllers/services_controller.index')
+  router.get('/search', '#controllers/services_controller.search')
+  router.get('/:id', '#controllers/services_controller.show')
+}).prefix('/services')
+
