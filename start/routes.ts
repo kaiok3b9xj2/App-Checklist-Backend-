@@ -46,3 +46,14 @@ router.group(() => {
   router.get('/:id', '#controllers/services_controller.show')
 }).prefix('/services')
 
+// Rotas de veículos
+router.group(() => {
+  router.get('/', '#controllers/vehicles_controller.index')
+  router.get('/search', '#controllers/vehicles_controller.search')
+  router.get('/active', '#controllers/vehicles_controller.active')
+  router.get('/plate/:placa', '#controllers/vehicles_controller.findByPlate')
+  router.get('/:id', '#controllers/vehicles_controller.show')
+  //router.post('/', '#controllers/vehicles_controller.store')
+  //router.put('/:id', '#controllers/vehicles_controller.update')
+  //router.delete('/:id', '#controllers/vehicles_controller.destroy')
+}).prefix('/vehicles')
